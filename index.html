@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BirdTRX — Your private birding field journal</title>
-<meta name="description" content="BirdTRX is a private birding field journal with on-device bird song identification. Where birding becomes a diary. Made by a Scottish birder.">
+<title>BirdTRX – Bird Song Identifier &amp; Birdwatching Diary</title>
+<meta name="description" content="Identify bird songs and calls offline on Android. Save recordings, photos and sightings in your private birdwatching diary and watch your life list grow.">
 
 <!-- Open Graph / social preview -->
-<meta property="og:title" content="BirdTRX — Your private birding field journal">
+<meta property="og:title" content="BirdTRX – Bird Song Identifier &amp; Birdwatching Diary">
 <meta property="og:description" content="On-device bird song ID and a journal you'll actually want to revisit. Private by design. No account, no ads.">
 <meta property="og:type" content="website">
 
@@ -82,6 +82,18 @@
     max-width: 560px; margin: 24px auto 0; line-height: 1.5;
   }
   .hero-actions { display: flex; gap: 14px; justify-content: center; align-items: center; margin-top: 36px; flex-wrap: wrap; }
+
+  /* Hero screenshot pair: the ID result, then the entry it becomes */
+  .hero-shots { display: flex; justify-content: center; align-items: center; gap: 22px; margin-top: 54px; flex-wrap: wrap; }
+  .hero-shots figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 13px; }
+  .hero-shots .phone { width: 216px; }
+  .hero-shots figcaption { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--sage); }
+  .hero-shots .shots-arrow { color: var(--terra); font-size: 30px; line-height: 1; margin-bottom: 30px; }
+  @media (max-width: 760px) {
+    .hero-shots { flex-direction: column; gap: 10px; }
+    .hero-shots .phone { width: 200px; }
+    .hero-shots .shots-arrow { transform: rotate(90deg); margin: 2px 0; }
+  }
 
   .btn-play {
     display: inline-flex; align-items: center; gap: 10px;
@@ -282,8 +294,8 @@
   <!-- HERO -->
   <header class="hero">
     <div class="wrap">
-      <h1>Where birding<br>becomes <em>a diary.</em></h1>
-      <p class="sub">BirdTRX is a private birding field journal with bird song identification built in. Identify what you hear, and keep a diary you'll actually want to look back on.</p>
+      <h1>Identify birds by song.<br><em>Keep the moment.</em></h1>
+      <p class="sub">Hear a bird you don't recognise? BirdTRX identifies bird songs and calls on your Android phone, even offline once the model is downloaded. Save the recording with your photos and notes in your own birdwatching diary.</p>
       <div class="hero-actions">
         <a href="#get" class="badge-play" aria-label="Get it on Google Play">
           <svg viewBox="0 0 512 512" fill="currentColor" aria-hidden="true"><path d="M48 59.49v393a4.33 4.33 0 0 0 7.37 3.07L260 256 55.37 56.42A4.33 4.33 0 0 0 48 59.49Z"/><path d="M345.8 174 89.22 32.64l-.16-.09c-4.42-2.4-8.62 3.58-5 7.06l201.13 200.32Z"/><path d="M84.08 472.39c-3.64 3.48.56 9.46 5 7.06l.16-.09L345.8 338l-60.61-65.85Z"/><path d="M449.38 231.93 374.31 191l-66.94 65 66.94 65 75.07-40.93a25.2 25.2 0 0 0 0-44.14Z"/></svg>
@@ -294,6 +306,25 @@
         </a>
         <a href="#watch" class="btn-play"><span class="tri">▶</span> Watch the intro</a>
       </div>
+    </div>
+
+    <!-- HERO SCREENSHOT PAIR: the result, then the entry it becomes -->
+    <div class="wrap hero-shots reveal">
+      <figure>
+        <div class="phone">
+          <span class="phone-btn vol"></span><span class="phone-btn power"></span>
+          <div class="phone-screen"><img src="frame-birdsong.png?v=3" alt="A BirdTRX bird song identification result" loading="lazy"></div>
+        </div>
+        <figcaption>Identify by song</figcaption>
+      </figure>
+      <span class="shots-arrow" aria-hidden="true">&rarr;</span>
+      <figure>
+        <div class="phone">
+          <span class="phone-btn vol"></span><span class="phone-btn power"></span>
+          <div class="phone-screen"><img src="frame-journal.png?v=3" alt="The BirdTRX diary entry the sighting became" loading="lazy"></div>
+        </div>
+        <figcaption>Saved to your diary</figcaption>
+      </figure>
     </div>
 
     <!-- HERO VIDEO (quick intro) -->
@@ -443,6 +474,7 @@
   <!-- FINAL CTA -->
   <section class="final" id="get">
     <div class="wrap reveal">
+      <p class="eyebrow">Where birding becomes a diary</p>
       <h2>Start your <em>birding journal.</em></h2>
       <p>Free to use, with a generous daily Bird Song ID and your full journal. No account, no ads.</p>
       <div class="hero-actions">
