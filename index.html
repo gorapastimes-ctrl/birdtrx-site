@@ -10,10 +10,42 @@
 <meta property="og:title" content="BirdTRX – Bird Song Identifier &amp; Birdwatching Diary">
 <meta property="og:description" content="On-device bird song ID, saved into a birdwatching diary. No account, no ads.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://birdtrx.co.uk/frame-birdsong.png">
+
+<!-- Structured data: lets search engines and AI assistants read the app's facts directly -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "BirdTRX",
+  "description": "A birding diary for Android with on-device bird song identification, a life list, and eBird and BirdTrack export. Song identification is powered by BirdNET and runs offline on the phone.",
+  "operatingSystem": "Android",
+  "applicationCategory": "LifestyleApplication",
+  "author": { "@type": "Person", "name": "Don Simpson" },
+  "publisher": { "@type": "Organization", "name": "GoRa Pastimes" },
+  "url": "https://birdtrx.co.uk/",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.gora.birdtrx",
+  "image": "https://birdtrx.co.uk/frame-birdsong.png",
+  "offers": { "@type": "Offer", "price": "6.99", "priceCurrency": "GBP" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How does BirdTRX identify birds?", "acceptedAnswer": { "@type": "Answer", "text": "Tap the microphone and the app listens to the bird singing. It uses BirdNET, from the Cornell Lab of Ornithology, and the identification happens on your phone, so your recordings are never uploaded." } },
+    { "@type": "Question", "name": "Does it work without a phone signal?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Bird song identification runs on your phone with no signal, so it is fine out in the countryside." } },
+    { "@type": "Question", "name": "How much does it cost? Is there a subscription?", "acceptedAnswer": { "@type": "Answer", "text": "The app costs £6.99 on Google Play, paid once, with no subscription. There is also a free version, limited to one Bird Song ID a day. You don't need an account, and there are no ads." } },
+    { "@type": "Question", "name": "Is there an iPhone version?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. BirdTRX is for Android phones at the moment, and an iPhone version is planned for the future." } },
+    { "@type": "Question", "name": "Can I share my records with eBird or BirdTrack?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can export your records to eBird or BirdTrack from your life list." } }
+  ]
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
   :root {
@@ -36,7 +68,7 @@
   body {
     background: var(--bg);
     color: var(--ink);
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
@@ -45,9 +77,9 @@
   .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
 
   /* ---------- Typography ---------- */
-  h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 500; line-height: 1.08; letter-spacing: -0.01em; }
+  h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; line-height: 1.08; letter-spacing: -0.01em; }
   .eyebrow {
-    font-family: 'Inter', sans-serif; font-weight: 600; font-size: 12px;
+    font-family: 'Source Sans 3', sans-serif; font-weight: 600; font-size: 12px;
     letter-spacing: 0.14em; text-transform: uppercase; color: var(--terra);
     margin-bottom: 18px;
   }
@@ -61,7 +93,7 @@
     border-bottom: 1px solid var(--line);
   }
   .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-  .brand { display: flex; align-items: center; gap: 10px; font-family: 'Fraunces', serif; font-weight: 600; font-size: 20px; color: var(--forest); text-decoration: none; letter-spacing: -0.01em; }
+  .brand { display: flex; align-items: center; gap: 10px; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 20px; color: var(--forest); text-decoration: none; letter-spacing: -0.01em; }
   .brand-mark { width: 30px; height: 30px; border-radius: 9px; background: var(--forest); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 17px; }
   .nav-cta {
     font-size: 14px; font-weight: 600; color: #fff; background: var(--forest);
@@ -87,7 +119,7 @@
   .hero-shots { display: flex; justify-content: center; align-items: center; gap: 22px; margin-top: 54px; flex-wrap: wrap; }
   .hero-shots figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 13px; }
   .hero-shots .phone { width: 216px; }
-  .hero-shots figcaption { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--sage); }
+  .hero-shots figcaption { font-family: 'Source Sans 3', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--sage); }
   .hero-shots .shots-arrow { color: var(--terra); font-size: 30px; line-height: 1; margin-bottom: 30px; }
   @media (max-width: 760px) {
     .hero-shots { flex-direction: column; gap: 10px; }
@@ -115,7 +147,7 @@
   .badge-play:hover { background: #0f2715; transform: translateY(-1px); }
   .badge-play svg { width: 24px; height: 24px; flex-shrink: 0; }
   .badge-play .b-small { font-size: 10px; letter-spacing: 0.04em; opacity: .85; line-height: 1.2; }
-  .badge-play .b-big { font-size: 17px; font-weight: 600; line-height: 1.15; font-family: 'Fraunces', serif; }
+  .badge-play .b-big { font-size: 17px; font-weight: 600; line-height: 1.15; font-family: 'Cormorant Garamond', serif; }
 
   /* ---------- Video frames ---------- */
   .video-frame {
@@ -213,12 +245,12 @@
   .how-step .phone { width: 100%; max-width: 230px; }
   .how-num {
     width: 40px; height: 40px; border-radius: 50%; background: var(--forest); color: #fbf8f3;
-    font-family: 'Fraunces', serif; font-weight: 600; font-size: 21px;
+    font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 21px;
     display: flex; align-items: center; justify-content: center;
     margin-bottom: -20px; z-index: 3; position: relative;
     box-shadow: 0 4px 12px rgba(23,52,30,0.28);
   }
-  .how-step h4 { font-family: 'Fraunces', serif; font-weight: 600; font-size: 21px; color: var(--forest); margin-top: 22px; }
+  .how-step h4 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 21px; color: var(--forest); margin-top: 22px; }
   .how-step p { font-size: 14.5px; color: var(--ink-soft); margin-top: 7px; line-height: 1.5; max-width: 230px; }
   .how-arrow { display: none; }
 
@@ -229,14 +261,14 @@
   .band h2 { color: #fff; font-size: clamp(28px, 4.4vw, 44px); max-width: 640px; }
   .band p { color: rgba(251,248,243,0.82); font-size: 17px; margin-top: 18px; max-width: 560px; line-height: 1.65; }
   .band-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 50px; }
-  .band-point h4 { font-family: 'Fraunces', serif; font-weight: 600; font-size: 19px; color: #fff; margin-bottom: 7px; }
+  .band-point h4 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 19px; color: #fff; margin-bottom: 7px; }
   .band-point p { font-size: 14.5px; color: rgba(251,248,243,0.72); margin-top: 0; }
 
   /* Powered-by strip */
   .powered { text-align: center; }
   .powered .eyebrow { color: var(--terra); }
   .powered p { max-width: 600px; margin: 0 auto; color: var(--ink-soft); font-size: 16px; }
-  .powered .logos { display: flex; gap: 36px; justify-content: center; align-items: center; margin-top: 28px; flex-wrap: wrap; font-family: 'Fraunces', serif; font-size: 18px; color: var(--forest); font-weight: 600; }
+  .powered .logos { display: flex; gap: 36px; justify-content: center; align-items: center; margin-top: 28px; flex-wrap: wrap; font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--forest); font-weight: 600; }
   .powered .logos span { opacity: .75; }
 
   /* Final CTA */
@@ -246,10 +278,24 @@
   .final p { font-size: 18px; color: var(--ink-soft); margin: 20px auto 0; max-width: 480px; }
   .final .hero-actions { margin-top: 34px; }
 
+  /* FAQ */
+  .faq-section .section-head { margin-bottom: 36px; }
+  .faq { max-width: 760px; margin: 0 auto; border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary {
+    cursor: pointer; list-style: none; display: flex; justify-content: space-between;
+    align-items: center; gap: 20px; padding: 20px 2px;
+    font-family: 'Cormorant Garamond', Georgia, serif; font-size: 22px; font-weight: 600; color: var(--forest);
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; font-size: 24px; line-height: 1; color: var(--terra); }
+  .faq details[open] summary::after { content: "\2013"; }
+  .faq details p { padding: 0 2px 22px; color: var(--ink-soft); font-size: 16.5px; line-height: 1.65; max-width: 680px; }
+
   /* Footer */
   footer { border-top: 1px solid var(--line); padding: 44px 0; }
   .foot-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
-  .foot-brand { font-family: 'Fraunces', serif; font-weight: 600; color: var(--forest); font-size: 17px; }
+  .foot-brand { font-family: 'Cormorant Garamond', serif; font-weight: 600; color: var(--forest); font-size: 17px; }
   .foot-links { display: flex; gap: 24px; flex-wrap: wrap; }
   .foot-links a { color: var(--ink-soft); text-decoration: none; font-size: 14px; transition: color .2s ease; }
   .foot-links a:hover { color: var(--forest); }
@@ -283,7 +329,7 @@
   <div class="wrap nav-inner">
     <a href="#top" class="brand"><span class="brand-mark">🐦</span> BirdTRX</a>
     <div class="nav-right">
-      <a href="faq.html" class="nav-link">FAQ</a>
+      <a href="#faq" class="nav-link">FAQ</a>
       <a href="#get" class="nav-cta">Get the app</a>
     </div>
   </div>
@@ -306,6 +352,7 @@
         </a>
         <a href="#watch" class="btn-play"><span class="tri">▶</span> Watch the intro</a>
       </div>
+      <p style="margin-top:18px;font-size:14px;color:var(--sage)">For Android. £6.99 once on Google Play, no subscription, no account, no ads. An iPhone version is planned.</p>
     </div>
 
     <!-- HERO SCREENSHOT PAIR: the result, then the entry it becomes -->
@@ -370,10 +417,10 @@
         <div class="feature-text">
           <p class="eyebrow">Bird Song ID</p>
           <h3>It names the bird while you're still listening.</h3>
-          <p>Tap the microphone and BirdTRX identifies birds by song using BirdNET — more than 9,800 bird species, recognised right on your phone, with no signal needed in the field. What you hear drops straight into your journal entry.</p>
+          <p>Tap the microphone and BirdTRX identifies birds by song using BirdNET, right on your phone with no signal needed in the field. What you hear drops straight into your journal entry.</p>
         </div>
         <div class="feature-visual trio">
-          <img src="trio-birdsong.png" alt="BirdTRX Bird Song ID — live detection, recording, and results" loading="lazy">
+          <img src="trio-birdsong.png" alt="BirdTRX Bird Song ID: live detection, recording, and results" loading="lazy">
         </div>
       </div>
 
@@ -381,7 +428,7 @@
         <div class="feature-text">
           <p class="eyebrow">Rich diary entries</p>
           <h3>Photos, notes, and the day around it.</h3>
-          <p>Add photos, voice notes and your own written account — each entry stamped with the date, time, weather and location. A diary that's yours to keep.</p>
+          <p>Add photos, voice notes and your own written account; each entry is stamped with the date, time, weather and location. A diary that's yours to keep.</p>
         </div>
         <div class="feature-visual">
           <div class="phone">
@@ -397,7 +444,7 @@
         <div class="feature-text">
           <p class="eyebrow">Life list</p>
           <h3>Watch your life list grow.</h3>
-          <p>Every sighting becomes a record — automatically. Tap any species to see every time and place you've encountered it, and export your records to eBird or BirdTrack.</p>
+          <p>Every sighting becomes a record, automatically. Tap any species to see every time and place you've encountered it, and export your records to eBird or BirdTrack.</p>
         </div>
         <div class="feature-visual">
           <div class="phone">
@@ -411,34 +458,12 @@
     </div>
   </section>
 
-  <!-- EXPLAINER VIDEO -->
-  <section style="padding-top:0">
-    <div class="wrap">
-      <div class="section-head center reveal" style="margin-bottom:40px">
-        <p class="eyebrow">See it in action</p>
-        <h2>A morning's birding, kept.</h2>
-      </div>
-      <div class="reveal">
-        <!-- TO ADD YOUR EXPLAINER VIDEO: replace the .video-placeholder div below with:
-             <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" title="BirdTRX explainer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-        -->
-        <div class="video-frame">
-          <div class="video-placeholder">
-            <span class="pp">▶</span>
-            <span class="pl">Explainer video</span>
-            <span class="ph">A fuller walkthrough — recording, identifying and journaling a day out. (Video coming soon.)</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- PRIVACY BAND -->
   <div class="band">
     <div class="wrap reveal">
       <p class="eyebrow">Private by design</p>
       <h2>Your journal lives on your phone.</h2>
-      <p>No account to create. No cloud lock-in. No advertising. BirdTRX runs bird song identification on your device — your recordings are never uploaded.</p>
+      <p>No account to create, no cloud lock-in, and no advertising. BirdTRX runs bird song identification on your device, so your recordings are never uploaded.</p>
       <div class="band-points">
         <div class="band-point">
           <h4>On-device ID</h4>
@@ -450,7 +475,7 @@
         </div>
         <div class="band-point">
           <h4>No ads, ever</h4>
-          <p>A calm, quiet space to record your birding — nothing trying to sell to you.</p>
+          <p>A calm, quiet space to record your birding, with nothing trying to sell to you.</p>
         </div>
       </div>
     </div>
@@ -460,11 +485,45 @@
   <section class="powered">
     <div class="wrap reveal">
       <p class="eyebrow">What powers it</p>
-      <p>Bird song identification is powered by BirdNET, from the K. Lisa Yang Center for Conservation Bioacoustics at the Cornell Lab of Ornithology. Birding sites and rarities are powered by eBird.</p>
+      <p>Bird song identification is powered by BirdNET, from the K. Lisa Yang Center for Conservation Bioacoustics at the Cornell Lab of Ornithology and Chemnitz University of Technology. It runs entirely offline on your phone, recognises more than 9,800 bird species worldwide, and sharpens results to the birds likely in your area (Europe, North America and Australia/New Zealand). Birding sites and rarities are powered by eBird.</p>
       <div class="logos">
         <span>BirdNET</span>
         <span>Cornell Lab</span>
         <span>eBird</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- FAQ -->
+  <section class="faq-section" id="faq">
+    <div class="wrap reveal">
+      <div class="section-head center">
+        <p class="eyebrow">Questions</p>
+        <h2>Good to know.</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>How does BirdTRX identify birds?</summary>
+          <p>Tap the microphone and the app listens to the bird singing. It uses BirdNET, from the Cornell Lab of Ornithology, and the identification happens on your phone, so your recordings are never uploaded.</p>
+        </details>
+        <details>
+          <summary>Does it work without a phone signal?</summary>
+          <p>Yes. Bird song identification runs on your phone with no signal, so it is fine out in the countryside.</p>
+        </details>
+        <details>
+          <summary>How much does it cost? Is there a subscription?</summary>
+          <p>The app costs £6.99 on Google Play, paid once, with no subscription. There is also a free version, limited to one Bird Song ID a day. You don't need an account, and there are no ads.</p>
+        </details>
+        <details>
+          <summary>Is there an iPhone version?</summary>
+          <p>Not yet. BirdTRX is for Android phones at the moment, and an iPhone version is planned for the future.</p>
+        </details>
+        <details>
+          <summary>Can I share my records with eBird or BirdTrack?</summary>
+          <p>Yes. You can export your records to eBird or BirdTrack from your life list.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -476,7 +535,7 @@
     <div class="wrap reveal">
       <p class="eyebrow">Where birding becomes a diary</p>
       <h2>Start your <em>birding journal.</em></h2>
-      <p>Free to use, with a Bird Song ID every day and the full journal. No account, no ads.</p>
+      <p>£6.99 once on Google Play, with no subscription. Or start free with one Bird Song ID a day and the full journal. No account, no ads.</p>
       <div class="hero-actions">
         <a href="https://play.google.com/store/apps/details?id=com.gora.birdtrx" class="badge-play" aria-label="Get it on Google Play">
           <svg viewBox="0 0 512 512" fill="currentColor" aria-hidden="true"><path d="M48 59.49v393a4.33 4.33 0 0 0 7.37 3.07L260 256 55.37 56.42A4.33 4.33 0 0 0 48 59.49Z"/><path d="M345.8 174 89.22 32.64l-.16-.09c-4.42-2.4-8.62 3.58-5 7.06l201.13 200.32Z"/><path d="M84.08 472.39c-3.64 3.48.56 9.46 5 7.06l.16-.09L345.8 338l-60.61-65.85Z"/><path d="M449.38 231.93 374.31 191l-66.94 65 66.94 65 75.07-40.93a25.2 25.2 0 0 0 0-44.14Z"/></svg>
