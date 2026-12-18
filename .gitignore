@@ -1,0 +1,3 @@
+
+# local backups/exports, not site files
+*.zip
