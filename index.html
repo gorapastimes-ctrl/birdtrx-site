@@ -96,7 +96,7 @@
   }
   .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
   .brand { display: flex; align-items: center; gap: 10px; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 20px; color: var(--forest); text-decoration: none; letter-spacing: -0.01em; }
-  .brand-mark { width: 30px; height: 30px; border-radius: 9px; background: var(--forest); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 17px; }
+  .brand-mark { width: 30px; height: 30px; border-radius: 9px; object-fit: cover; display: block; }
   .nav-cta {
     font-size: 14px; font-weight: 600; color: #fff; background: var(--forest);
     padding: 9px 18px; border-radius: 999px; text-decoration: none;
@@ -329,7 +329,7 @@
 
 <nav>
   <div class="wrap nav-inner">
-    <a href="#top" class="brand"><span class="brand-mark">🐦</span> BirdTRX</a>
+    <a href="#top" class="brand"><img class="brand-mark" src="favicon.png?v=1" alt=""> BirdTRX</a>
     <div class="nav-right">
       <a href="#faq" class="nav-link">FAQ</a>
       <a href="#get" class="nav-cta">Get the app</a>
